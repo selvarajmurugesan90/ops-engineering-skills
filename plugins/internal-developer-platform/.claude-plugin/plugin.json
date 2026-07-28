@@ -1,0 +1,8 @@
+{
+  "name": "idp-skills",
+  "description": "Internal developer platform skills: no-code service catalog tools (Port/Cortex/OpsLevel), Humanitec Score workload specs, golden-path template design, and developer experience measurement.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["internal-developer-platform", "idp", "service-catalog", "humanitec", "score", "golden-path", "developer-experience", "agent-skills"]
+}

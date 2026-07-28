@@ -1,0 +1,8 @@
+{
+  "name": "itsm-tooling-skills",
+  "description": "Incident and ITSM tooling skills: PagerDuty/Opsgenie on-call configuration, ServiceNow ITSM integration, ChatOps runbook automation, and Linear issue tracking.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["pagerduty", "opsgenie", "servicenow", "itsm", "chatops", "linear", "on-call", "incident-tooling", "agent-skills"]
+}

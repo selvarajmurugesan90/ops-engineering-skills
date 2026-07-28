@@ -1,0 +1,8 @@
+{
+  "name": "policy-governance-skills",
+  "description": "Tool-specific Kubernetes policy and governance skills: OPA/Gatekeeper, Fairwinds Polaris/Goldilocks, and Kyverno.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["opa", "gatekeeper", "fairwinds", "polaris", "goldilocks", "kyverno", "policy-as-code", "agent-skills"]
+}

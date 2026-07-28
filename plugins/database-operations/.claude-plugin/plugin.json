@@ -1,0 +1,8 @@
+{
+  "name": "database-operations-skills",
+  "description": "Operational skills for running production databases: PostgreSQL, MongoDB, Redis, and Elasticsearch/OpenSearch tuning, high availability, configuration validation, and schema migration.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["postgresql", "mongodb", "redis", "elasticsearch", "opensearch", "database-operations", "schema-migration", "liquibase", "flyway", "agent-skills"]
+}

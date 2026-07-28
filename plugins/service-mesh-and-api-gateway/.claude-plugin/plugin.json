@@ -1,0 +1,8 @@
+{
+  "name": "service-mesh-gateway-skills",
+  "description": "Service mesh and API gateway skills: Linkerd, Consul, Cilium eBPF, Kong, Apigee, gRPC troubleshooting, and API gateway rate-limiting/quota management.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["linkerd", "consul", "cilium", "ebpf", "kong", "apigee", "grpc", "api-gateway", "service-mesh", "agent-skills"]
+}

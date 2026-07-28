@@ -1,0 +1,8 @@
+{
+  "name": "gitops-argo-skills",
+  "description": "Deep, tool-specific skills for the Argo project family: ArgoCD Application/ApplicationSet, Argo Workflows, Argo Rollouts, Argo Events, and multi-cluster GitOps.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["argocd", "argo-workflows", "argo-rollouts", "argo-events", "gitops", "kubernetes", "agent-skills"]
+}

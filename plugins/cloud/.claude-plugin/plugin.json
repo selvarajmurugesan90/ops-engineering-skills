@@ -1,0 +1,22 @@
+{
+  "name": "cloud-skills",
+  "description": "AWS, Azure, GCP, OCI, and on-prem landing zone, IAM hardening, FinOps, networking, storage, and disaster-recovery skills for AI coding agents.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ops Engineering Skills Maintainers"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "cloud",
+    "aws",
+    "azure",
+    "gcp",
+    "oci",
+    "on-prem",
+    "finops",
+    "iam",
+    "networking",
+    "disaster-recovery",
+    "agent-skills"
+  ]
+}

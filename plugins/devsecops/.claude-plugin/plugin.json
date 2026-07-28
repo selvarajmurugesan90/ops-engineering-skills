@@ -1,0 +1,21 @@
+{
+  "name": "devsecops-skills",
+  "description": "SAST/DAST/SCA, secrets management, supply-chain security (SLSA/SBOM), policy-as-code, and secure CI/CD gate skills for AI coding agents.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ops Engineering Skills Maintainers"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "devsecops",
+    "security",
+    "sast",
+    "dast",
+    "sca",
+    "sbom",
+    "slsa",
+    "secrets-management",
+    "policy-as-code",
+    "agent-skills"
+  ]
+}

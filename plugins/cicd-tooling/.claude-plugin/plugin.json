@@ -1,0 +1,8 @@
+{
+  "name": "cicd-tooling-skills",
+  "description": "Tool-specific pipeline authoring skills: Jenkins (per-repo, centralized, Groovy), Bamboo, GitHub Actions (single-repo and centralized), GitLab CI/CD, Azure Pipelines, AWS CodePipeline/CodeDeploy, and Gitea.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["jenkins", "bamboo", "github-actions", "gitlab-ci", "azure-pipelines", "azure-devops", "codepipeline", "codedeploy", "gitea", "groovy", "agent-skills"]
+}

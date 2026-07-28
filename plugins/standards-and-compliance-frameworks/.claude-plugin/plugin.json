@@ -1,0 +1,8 @@
+{
+  "name": "standards-compliance-skills",
+  "description": "Enterprise standards and compliance framework skills: CIS Benchmarks hardening, cloud Well-Architected Framework reviews, SOC2/ISO 27001/PCI-DSS/NIST CSF control mapping, and OWASP Top 10 secure coding standards.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["cis-benchmarks", "well-architected-framework", "soc2", "iso-27001", "pci-dss", "nist-csf", "owasp-top-10", "compliance", "agent-skills"]
+}

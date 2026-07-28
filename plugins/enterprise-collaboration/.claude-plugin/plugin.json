@@ -1,0 +1,8 @@
+{
+  "name": "enterprise-collaboration-skills",
+  "description": "Enterprise tracking and documentation skills: Jira ticket workflow/comments best practices, and Confluence page authoring/governance.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["jira", "confluence", "atlassian", "ticket-tracking", "documentation", "agent-skills"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ai-agent-skills",
+  "description": "Agent architecture, MCP server development, prompt/context engineering, agent evaluation, RAG pipeline design, and multi-agent orchestration skills.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ops Engineering Skills Maintainers"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "ai-agents",
+    "agentops",
+    "mcp",
+    "prompt-engineering",
+    "rag",
+    "llm",
+    "multi-agent",
+    "agent-skills"
+  ]
+}

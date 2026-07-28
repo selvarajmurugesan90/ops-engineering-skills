@@ -1,0 +1,8 @@
+{
+  "name": "iac-automation-skills",
+  "description": "Tool-specific infrastructure and automation skills beyond Terraform: AWS CloudFormation, Ansible, shell scripting, and Python automation for ops.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["cloudformation", "ansible", "shell-scripting", "python", "automation", "agent-skills"]
+}

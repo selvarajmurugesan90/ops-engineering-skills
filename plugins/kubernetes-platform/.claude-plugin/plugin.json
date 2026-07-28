@@ -1,0 +1,8 @@
+{
+  "name": "kubernetes-platform-skills",
+  "description": "Helm, Kustomize, Kubernetes Operators, Istio, NGINX Ingress, Calico/Flannel, EKS/AKS/GKE, OpenShift/ROSA, K3s, Docker/containerd, and cert-manager skills for AI coding agents.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["kubernetes", "helm", "kustomize", "istio", "eks", "aks", "gke", "openshift", "rosa", "k3s", "docker", "containerd", "cert-manager", "agent-skills"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "platform-extras-skills",
+  "description": "Observability and platform-engineering extras: Prometheus/Grafana, Velero backup/restore, Karpenter autoscaling, Backstage developer portal, and Kubernetes network policy/zero-trust.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["prometheus", "grafana", "velero", "karpenter", "backstage", "network-policy", "zero-trust", "agent-skills"]
+}

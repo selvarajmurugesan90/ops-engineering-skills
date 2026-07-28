@@ -1,0 +1,20 @@
+{
+  "name": "devops-skills",
+  "description": "CI/CD, GitOps, infrastructure-as-code, container release, artifact management, and deployment strategy skills for AI coding agents.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ops Engineering Skills Maintainers"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "devops",
+    "ci-cd",
+    "gitops",
+    "iac",
+    "terraform",
+    "kubernetes",
+    "release-engineering",
+    "claude-skills",
+    "agent-skills"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "security-tooling-skills",
+  "description": "Tool-specific security scanning and runtime protection skills: Trivy, OWASP ZAP, SonarQube, Prisma Cloud, Fortify, Sysdig Secure, Sealed Secrets, and External Secrets Operator.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["trivy", "owasp-zap", "sonarqube", "prisma-cloud", "fortify", "sysdig", "sealed-secrets", "external-secrets", "agent-skills"]
+}

@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "ops-engineering-skills",
+  "description": "Open-source, cross-agent Skills for DevOps, DevSecOps, Cloud, Kubernetes/platform engineering, CI/CD tooling, GitOps/Argo, policy, security scanning, SRE, standards/compliance, MLOps, AgentOps, and enterprise collaboration — build once, use in Claude Code, GitHub Copilot, OpenAI Codex, Cursor and Gemini CLI.",
+  "owner": {
+    "name": "Ops Engineering Skills Maintainers",
+    "url": "https://github.com/selvarajmurugesan90/ops-engineering-skills"
+  },
+  "plugins": [
+    {
+      "name": "devops-skills",
+      "source": "./plugins/devops",
+      "description": "CI/CD, GitOps, IaC, container release, artifact management, and deployment strategy skills.",
+      "category": "devops",
+      "keywords": ["devops", "ci-cd", "gitops", "terraform", "kubernetes", "release-engineering"]
+    },
+    {
+      "name": "devsecops-skills",
+      "source": "./plugins/devsecops",
+      "description": "SAST/DAST/SCA, secrets management, supply-chain security, policy-as-code, and secure pipeline gate skills.",
+      "category": "devsecops",
+      "keywords": ["devsecops", "security", "sast", "dast", "sbom", "slsa", "secrets-management"]
+    },
+    {
+      "name": "cloud-skills",
+      "source": "./plugins/cloud",
+      "description": "AWS, Azure, GCP, OCI, and on-prem landing zone, IAM, cost/FinOps, networking, storage, and disaster-recovery skills.",
+      "category": "cloud",
+      "keywords": ["cloud", "aws", "azure", "gcp", "oci", "on-prem", "finops", "iam", "disaster-recovery"]
+    },
+    {
+      "name": "kubernetes-platform-skills",
+      "source": "./plugins/kubernetes-platform",
+      "description": "Helm, Kustomize, Operators, Istio, NGINX Ingress, Calico/Flannel, EKS/AKS/GKE, OpenShift/ROSA, K3s, Docker/containerd, and cert-manager skills.",
+      "category": "kubernetes",
+      "keywords": ["kubernetes", "helm", "kustomize", "istio", "eks", "aks", "gke", "openshift", "rosa", "k3s", "docker", "containerd", "cert-manager"]
+    },
+    {
+      "name": "cicd-tooling-skills",
+      "source": "./plugins/cicd-tooling",
+      "description": "Tool-specific pipeline skills: Jenkins (per-repo, centralized, Groovy), Bamboo, GitHub Actions (single-repo and centralized), GitLab CI/CD, AWS CodePipeline/CodeDeploy, and Gitea.",
+      "category": "cicd",
+      "keywords": ["jenkins", "bamboo", "github-actions", "gitlab-ci", "codepipeline", "codedeploy", "gitea", "groovy"]
+    },
+    {
+      "name": "gitops-argo-skills",
+      "source": "./plugins/gitops-argo-ecosystem",
+      "description": "Deep, tool-specific skills for the Argo project family: ArgoCD Application/ApplicationSet, Argo Workflows, Argo Rollouts, Argo Events, and multi-cluster GitOps.",
+      "category": "gitops",
+      "keywords": ["argocd", "argo-workflows", "argo-rollouts", "argo-events", "gitops", "kubernetes"]
+    },
+    {
+      "name": "policy-governance-skills",
+      "source": "./plugins/policy-and-governance-tooling",
+      "description": "Tool-specific Kubernetes policy and governance skills: OPA/Gatekeeper, Fairwinds Polaris/Goldilocks, and Kyverno.",
+      "category": "policy",
+      "keywords": ["opa", "gatekeeper", "fairwinds", "polaris", "goldilocks", "kyverno", "policy-as-code"]
+    },
+    {
+      "name": "iac-automation-skills",
+      "source": "./plugins/iac-and-automation-tooling",
+      "description": "Tool-specific infrastructure and automation skills beyond Terraform: AWS CloudFormation, Ansible, shell scripting, and Python automation for ops.",
+      "category": "iac",
+      "keywords": ["cloudformation", "ansible", "shell-scripting", "python", "automation"]
+    },
+    {
+      "name": "security-tooling-skills",
+      "source": "./plugins/security-scanning-tooling",
+      "description": "Tool-specific security scanning and runtime protection skills: Trivy, OWASP ZAP, SonarQube, Prisma Cloud, Fortify, Sysdig Secure, Sealed Secrets, and External Secrets Operator.",
+      "category": "security",
+      "keywords": ["trivy", "owasp-zap", "sonarqube", "prisma-cloud", "fortify", "sysdig", "sealed-secrets", "external-secrets"]
+    },
+    {
+      "name": "enterprise-collaboration-skills",
+      "source": "./plugins/enterprise-collaboration",
+      "description": "Enterprise tracking and documentation skills: Jira ticket workflow/comments best practices, and Confluence page authoring/governance.",
+      "category": "collaboration",
+      "keywords": ["jira", "confluence", "atlassian", "ticket-tracking", "documentation"]
+    },
+    {
+      "name": "platform-extras-skills",
+      "source": "./plugins/observability-and-platform-extras",
+      "description": "Observability and platform-engineering extras: Prometheus/Grafana, Kubecost, Velero backup/restore, Karpenter autoscaling, Backstage developer portal, and Kubernetes network policy/zero-trust.",
+      "category": "observability",
+      "keywords": ["prometheus", "grafana", "kubecost", "velero", "karpenter", "backstage", "network-policy", "zero-trust"]
+    },
+    {
+      "name": "standards-compliance-skills",
+      "source": "./plugins/standards-and-compliance-frameworks",
+      "description": "Enterprise standards and compliance skills: CIS Benchmarks, cloud Well-Architected Framework reviews, SOC2/ISO 27001/PCI-DSS/NIST CSF mapping, and OWASP Top 10 secure coding standards.",
+      "category": "standards",
+      "keywords": ["cis-benchmarks", "well-architected-framework", "soc2", "iso-27001", "pci-dss", "nist-csf", "owasp-top-10", "compliance"]
+    },
+    {
+      "name": "sre-skills",
+      "source": "./plugins/site-reliability-engineering",
+      "description": "Site Reliability Engineering skills: SLI/SLO/error-budget design, incident response and on-call management, blameless postmortems, capacity planning/load testing, toil reduction, and chaos engineering.",
+      "category": "sre",
+      "keywords": ["sre", "slo", "sli", "error-budget", "incident-response", "on-call", "postmortem", "chaos-engineering", "capacity-planning"]
+    },
+    {
+      "name": "ai-agent-skills",
+      "source": "./plugins/ai-agent",
+      "description": "Agent architecture, MCP server development, prompt/context engineering, evaluation, RAG, and multi-agent orchestration skills.",
+      "category": "ai-agent",
+      "keywords": ["ai-agents", "mcp", "prompt-engineering", "rag", "llm", "agent-evaluation"]
+    },
+    {
+      "name": "mlops-skills",
+      "source": "./plugins/mlops",
+      "description": "Model packaging, feature stores, training pipelines, monitoring/drift, LLMOps, experiment tracking, and serving skills.",
+      "category": "mlops",
+      "keywords": ["mlops", "llmops", "model-serving", "feature-store", "experiment-tracking", "model-monitoring"]
+    },
+    {
+      "name": "database-operations-skills",
+      "source": "./plugins/database-operations",
+      "description": "Operational skills for running production databases: PostgreSQL, MongoDB, Redis, and Elasticsearch/OpenSearch tuning, high availability, configuration validation, and schema migration.",
+      "category": "database",
+      "keywords": ["postgresql", "mongodb", "redis", "elasticsearch", "opensearch", "database-operations", "schema-migration"]
+    },
+    {
+      "name": "data-messaging-skills",
+      "source": "./plugins/messaging-and-data-orchestration",
+      "description": "Messaging, streaming, and data-pipeline orchestration skills: Kafka, RabbitMQ, NATS/Pulsar configuration and troubleshooting, and Airflow/Dagster/Prefect DAG authoring.",
+      "category": "messaging",
+      "keywords": ["kafka", "rabbitmq", "nats", "pulsar", "airflow", "dagster", "prefect", "data-orchestration"]
+    },
+    {
+      "name": "service-mesh-gateway-skills",
+      "source": "./plugins/service-mesh-and-api-gateway",
+      "description": "Service mesh and API gateway skills: Linkerd, Consul, Cilium eBPF, Kong, Apigee, gRPC troubleshooting, and API gateway rate-limiting/quota management.",
+      "category": "service-mesh",
+      "keywords": ["linkerd", "consul", "cilium", "ebpf", "kong", "apigee", "grpc", "api-gateway"]
+    },
+    {
+      "name": "serverless-compute-skills",
+      "source": "./plugins/serverless-and-alternative-compute",
+      "description": "Serverless and alternative compute skills: AWS Lambda, Azure Functions, Google Cloud Functions, Knative, Dapr, and HashiCorp Nomad.",
+      "category": "serverless",
+      "keywords": ["lambda", "azure-functions", "cloud-functions", "knative", "dapr", "nomad", "serverless", "faas"]
+    },
+    {
+      "name": "idp-skills",
+      "source": "./plugins/internal-developer-platform",
+      "description": "Internal developer platform skills: no-code service catalog tools (Port/Cortex/OpsLevel), Humanitec Score workload specs, golden-path template design, and developer experience measurement.",
+      "category": "platform-engineering",
+      "keywords": ["internal-developer-platform", "idp", "service-catalog", "humanitec", "golden-path", "developer-experience"]
+    },
+    {
+      "name": "itsm-tooling-skills",
+      "source": "./plugins/incident-tooling-and-itsm",
+      "description": "Incident and ITSM tooling skills: PagerDuty/Opsgenie on-call configuration, ServiceNow ITSM integration, ChatOps runbook automation, and Linear issue tracking.",
+      "category": "itsm",
+      "keywords": ["pagerduty", "opsgenie", "servicenow", "itsm", "chatops", "linear", "on-call"]
+    },
+    {
+      "name": "role-based-practices-skills",
+      "source": "./plugins/role-based-engineering-practices",
+      "description": "Engineering-level-scoped operational practice skills: runbook execution and escalation, independent solution design and technical review, technical roadmap ownership and cross-team coordination, and system design/technology selection with architecture decision records.",
+      "category": "engineering-practices",
+      "keywords": ["engineering-practices", "runbook-execution", "technical-review", "technical-roadmap", "system-design", "architecture-decision-records"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "sre-skills",
+  "description": "Site Reliability Engineering skills: SLI/SLO/error-budget design, incident response and on-call management, blameless postmortems, capacity planning/load testing, toil reduction, and chaos engineering.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["sre", "slo", "sli", "error-budget", "incident-response", "on-call", "postmortem", "chaos-engineering", "capacity-planning", "agent-skills"]
+}

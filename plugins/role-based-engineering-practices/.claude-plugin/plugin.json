@@ -1,0 +1,8 @@
+{
+  "name": "role-based-practices-skills",
+  "description": "Engineering-level-scoped operational practice skills: runbook execution and escalation, independent solution design and technical review, technical roadmap ownership and cross-team coordination, and system design/technology selection with architecture decision records.",
+  "version": "1.0.0",
+  "author": { "name": "Ops Engineering Skills Maintainers" },
+  "license": "Apache-2.0",
+  "keywords": ["engineering-practices", "runbook-execution", "technical-review", "technical-roadmap", "system-design", "architecture-decision-records", "agent-skills"]
+}

@@ -1,0 +1,51 @@
+name: Validate skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install validator dependencies
+        run: pip install pyyaml
+
+      - name: Run schema/lint validator
+        run: python3 scripts/validate_skills.py
+
+      - name: Validate marketplace.json / plugin.json syntax
+        run: |
+          python3 - <<'PY'
+          import json, sys, glob
+          files = ["/.claude-plugin/marketplace.json".lstrip("/")] + glob.glob("plugins/*/.claude-plugin/plugin.json")
+          # marketplace.json path fix
+          files[0] = ".claude-plugin/marketplace.json"
+          failed = False
+          for f in files:
+              try:
+                  json.load(open(f))
+                  print(f"OK   {f}")
+              except Exception as e:
+                  print(f"FAIL {f}: {e}")
+                  failed = True
+          sys.exit(1 if failed else 0)
+          PY
+
+      - name: Check for TODO placeholders left in shipped content
+        run: |
+          if grep -rn "REPLACE_WITH_GITHUB_ORG" plugins/ template/ 2>/dev/null; then
+            echo "Found unresolved placeholder inside plugins/ or template/ — fix before merging."
+            exit 1
+          fi
+          echo "No placeholders found in skill content."
