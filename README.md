@@ -171,7 +171,10 @@ read it before contributing a skill.
 ## Installation
 
 Four ways to install, in order of convenience. All four give you the exact
-same skill content — pick whichever fits your agent and workflow.
+same skill content — pick whichever fits your agent and workflow. Options 1
+and 2 are verified end-to-end against this live repository: marketplace add
++ plugin install, and `npx skills add` + a real skill install, both confirmed
+working with no separate publishing step required.
 
 ### Option 1: Claude Code Marketplace (Recommended)
 
@@ -219,17 +222,21 @@ a generic installer for any Agent-Skills-standard repository — no Claude Code
 required, works for any compliant agent.
 
 ```bash
-# Install every domain
-npx skills add selvarajmurugesan90/ops-engineering-skills
+# Preview every skill in the repository before installing anything
+npx skills add selvarajmurugesan90/ops-engineering-skills --list
 
-# Or install a single domain plugin
-npx skills add selvarajmurugesan90/ops-engineering-skills --plugin cloud
-npx skills add selvarajmurugesan90/ops-engineering-skills --plugin kubernetes-platform
+# Install a single skill for a specific agent, no prompts
+npx skills add selvarajmurugesan90/ops-engineering-skills \
+  --skill pod-crashloop-and-oom-troubleshooting --agent claude-code -y
+
+# Install every skill across all 296, for all supported agents
+npx skills add selvarajmurugesan90/ops-engineering-skills --all
 ```
 
 This resolves the same `plugins/<domain>/skills/` folders as the other
-methods and drops them into your agent's local skills directory
-(auto-detected, or pass `--target <dir>` to control where).
+methods and installs them straight into your agent's local skills directory
+(e.g. `.claude/skills/`, `.agents/skills/`) — no `--target` needed, and no
+publishing step beyond this repository being public on GitHub.
 
 ### Option 3: `install.sh` (the repo's own cross-agent installer)
 
